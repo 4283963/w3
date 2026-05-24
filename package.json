@@ -1,0 +1,21 @@
+{
+  "name": "draft-compare",
+  "version": "1.0.0",
+  "description": "草稿比对工具 - 透明悬浮窗叠加对比 + 像素级差异热力图",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --enable-logging"
+  },
+  "keywords": ["electron", "image-compare", "diff", "heatmap"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sharp": "^0.33.0",
+    "pngjs": "^7.0.0"
+  }
+}
